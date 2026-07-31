@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on website for znu<br>🤓 I’m looking to collaborate on startup<br>🌱 I’m currently learning to become a fullstack developer <br>💕 Fun fact I love coding 
+>🤓 I’m looking to collaborate on startup<br>🌱 I’m currently learning to become a fullstack developer <br>💕 Fun fact I love coding 
 
 
 ## 🌐 Socials:
